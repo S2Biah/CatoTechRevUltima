@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../img/banner.jpg");
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.login-paper {
+  padding: 2.5rem 2rem 1.2rem 2rem;
+  width: 350px;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #ff5a18;
+  font-weight: 900;
+  font-size: 9.5rem;
+  font-family: "Segoe UI", Arial, sans-serif;
+  letter-spacing: 1px;
+}
+
+.MuiTextField-root {
+  margin-bottom: 1rem !important;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  margin-top: -0.5rem;
+}
+
+.login-options .MuiFormControlLabel-root {
+  margin-right: 0;
+}
+
+.login-options .MuiLink-root {
+  color: #555;
+  font-size: 0.97rem;
+  font-weight: 400;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.login-options .MuiLink-root:hover {
+  color: #ff5a18;
+}
+
+.MuiButton-root {
+  background: #0a1a2f !important;
+  color: #ff5a18 !important;
+  font-weight: bold;
+  margin-top: 1rem;
+  border-radius: 8px;
+  height: 44px;
+  font-size: 1.1rem;
+  transition: background 0.2s;
+}
+
+.MuiButton-root:hover {
+  background: #13294b !important;
+}
+
+.MuiLink-root {
+  color: #e14ca6;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.MuiLink-root:hover {
+  color: #ff5a18;
+}
+
+.login-paper .MuiFormControlLabel-root {
+  margin-right: 0;
+}
+
+.login-footer {
+  margin-top: 1.2rem;
+  font-size: 1.1rem;
+  text-align: right; /* Alinha à direita */
+  width: 100%;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-weight: 700;
+  background: linear-gradient(90deg, #6b21a8 0%, #ec4899 60%, #f97316 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: 0.5px;
+  position: relative;
+}
